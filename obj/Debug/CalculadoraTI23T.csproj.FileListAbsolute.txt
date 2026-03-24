@@ -1,0 +1,8 @@
+C:\Users\joao.vrmaciel1\source\repos\CalculadoraTI23T\CalculadoraTI23T\obj\Debug\CalculadoraTI23T.csproj.AssemblyReference.cache
+C:\Users\joao.vrmaciel1\source\repos\CalculadoraTI23T\CalculadoraTI23T\obj\Debug\CalculadoraTI23T.csproj.CoreCompileInputs.cache
+C:\Users\joao.vrmaciel1\source\repos\CalculadoraTI23T\CalculadoraTI23T\bin\Debug\CalculadoraTI23T.exe.config
+C:\Users\joao.vrmaciel1\source\repos\CalculadoraTI23T\CalculadoraTI23T\bin\Debug\CalculadoraTI23T.exe
+C:\Users\joao.vrmaciel1\source\repos\CalculadoraTI23T\CalculadoraTI23T\bin\Debug\CalculadoraTI23T.pdb
+C:\Users\joao.vrmaciel1\source\repos\CalculadoraTI23T\CalculadoraTI23T\obj\Debug\CalculadoraTI23T.exe
+C:\Users\joao.vrmaciel1\source\repos\CalculadoraTI23T\CalculadoraTI23T\obj\Debug\CalculadoraTI23T.pdb
+C:\Users\joao.vrmaciel1\source\repos\CalculadoraTI23T\CalculadoraTI23T\obj\Debug\CalculadoraTI23T.exe.config
